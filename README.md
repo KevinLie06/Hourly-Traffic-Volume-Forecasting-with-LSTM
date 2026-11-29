@@ -343,5 +343,5 @@ tensorflow
 ## 7. References
 
 - Hochreiter, S., & Schmidhuber, J. (1997). Long Short-Term Memory. *Neural Computation, 9*(8), 1735-1780.
-- Metro Interstate Traffic Volume dataset (original source: UCI Machine Learning Repository, donated by John Hogue).
+- Metro Interstate Traffic Volume dataset U(S) (original source: https://www.kaggle.com/datasets/anshtanwar/metro-interstate-traffic-volume, donated by Ansh Tanwar).
 - TensorFlow/Keras documentation: https://www.tensorflow.org/api_docs/python/tf/keras
